@@ -5,14 +5,14 @@ PATH
       activesupport (>= 6.1, < 9)
       jwt (~> 2.2)
       nokogiri (~> 1.0)
-      pdf-reader (>= 2.4, < 2.17)
+      pdf-reader (>= 2.4, < 2.19)
       rest-client (~> 2.1.0)
       rexml (~> 3.4.0)
 
 GEM
   remote: https://rubygems.org/
   specs:
-    Ascii85 (2.0.2)
+    Ascii85 (3.0.0)
     activesupport (8.1.4.1)
       base64
       bigdecimal
@@ -31,7 +31,7 @@ GEM
     afm (1.0.1)
     ast (2.4.3)
     base64 (0.3.0)
-    bigdecimal (3.1.9)
+    bigdecimal (3.3.1)
     coderay (1.1.3)
     concurrent-ruby (1.3.8)
     connection_pool (3.0.3)
@@ -79,8 +79,8 @@ GEM
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
-    pdf-reader (2.16.0)
-      Ascii85 (>= 1.0, < 3.0, != 2.0.0)
+    pdf-reader (2.18.0)
+      Ascii85 (>= 1.0, < 4.0, != 2.0.0)
       afm (>= 0.2.1, < 2)
       hashery (~> 2.0)
       ttfunk
